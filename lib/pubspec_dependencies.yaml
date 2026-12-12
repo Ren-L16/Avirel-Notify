@@ -1,0 +1,8 @@
+# Add these under `dependencies:` in your project's pubspec.yaml
+# (run `flutter pub get` afterwards)
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^1.32.12
+  flutter_local_notifications: ^18.0.1
